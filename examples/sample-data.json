@@ -1,0 +1,80 @@
+{
+  "applications": [
+    {
+      "blocker": "card verification by user",
+      "id": "example-vps",
+      "name": "Example Always Free VPS",
+      "next_retry": "2026-01-02 09:00",
+      "section": "applying"
+    }
+  ],
+  "domain": {
+    "auto_renew": "off",
+    "cf_plan": "Free",
+    "cf_status": "Active",
+    "dns_records": "0",
+    "dnssec": "off",
+    "domain": "example.com",
+    "expiry": "2027-01-01",
+    "nameservers": [
+      "ns1.example.net",
+      "ns2.example.net"
+    ],
+    "registrar": "Example Registrar"
+  },
+  "machines": [
+    {
+      "account_masked": "us***@example.com",
+      "console_url": "https://example.com/console",
+      "cpu": "2 cores",
+      "disk": "40 GiB",
+      "duration_limit": "expires 2027-01-01",
+      "gpu": "none",
+      "id": "example-server",
+      "memory": "2 GiB",
+      "name": "Example Cloud Server",
+      "os": "Ubuntu 24.04",
+      "status": "running",
+      "vendor": "Example Cloud"
+    },
+    {
+      "account_masked": "us***@example.com",
+      "console_url": "https://example.com/",
+      "cpu": "4 vCPU",
+      "disk": "20 GiB",
+      "duration_limit": "idle auto-pause",
+      "gpu": "none",
+      "id": "example-box",
+      "memory": "8 GiB",
+      "name": "Example Free Box",
+      "os": "Debian",
+      "status": "paused",
+      "vendor": "Example"
+    }
+  ],
+  "note": "Sample data only. Replace with your own confirmed console state; never put passwords, keys, cookies, tokens or codes here.",
+  "points": {
+    "checked_in_today": true,
+    "remaining_points": 780,
+    "target_points": 1000,
+    "tasks": [
+      {
+        "name": "Daily check-in",
+        "points": 10,
+        "status": "done"
+      },
+      {
+        "name": "Browse a case",
+        "points": 10,
+        "status": "done"
+      },
+      {
+        "name": "Star a repo",
+        "points": 30,
+        "status": "pending"
+      }
+    ],
+    "today_earned": 110,
+    "total_points": 220
+  }
+}
