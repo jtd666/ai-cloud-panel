@@ -53,6 +53,29 @@
     }
   ],
   "note": "Sample data only. Replace with your own confirmed console state; never put passwords, keys, cookies, tokens or codes here.",
+  "own_servers": [
+    {
+      "access": "SSH key login (example only; never store passwords or private keys)",
+      "confirmed_at": "2026-01-01 09:00",
+      "cpu_usage": 12,
+      "disk_usage": 30,
+      "expiry": "2027-01-01",
+      "id": "example-own-server",
+      "ip": "203.0.113.10",
+      "load_avg": "0.13 / 0.06 / 0.01",
+      "mem_usage": 45,
+      "name": "Example Own Server",
+      "note": "Sample card only. Probe before marking running; unknown/unreachable stays grey.",
+      "os": "Ubuntu 24.04",
+      "services": [
+        "example web service",
+        "example scheduled job runner"
+      ],
+      "specs": "2 cores / 2 GiB / 40 GiB",
+      "status": "unknown",
+      "vendor_region": "Example Cloud / Example Region"
+    }
+  ],
   "points": {
     "checked_in_today": true,
     "remaining_points": 750,
@@ -76,24 +99,5 @@
     ],
     "today_earned": 50,
     "total_points": 250
-  },
-  "own_servers": [
-    {
-      "access": "SSH key login (example only; never store passwords or private keys)",
-      "confirmed_at": "2026-01-01 09:00",
-      "expiry": "2027-01-01",
-      "id": "example-own-server",
-      "ip": "203.0.113.10",
-      "name": "Example Own Server",
-      "note": "Sample card only. Probe before marking running; unknown/unreachable stays grey.",
-      "os": "Ubuntu 24.04",
-      "services": [
-        "example web service",
-        "example scheduled job runner"
-      ],
-      "specs": "2 cores / 2 GiB / 40 GiB",
-      "status": "unknown",
-      "vendor_region": "Example Cloud / Example Region"
-    }
-  ]
+  }
 }
