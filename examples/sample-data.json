@@ -8,20 +8,50 @@
       "section": "applying"
     }
   ],
-  "domain": {
-    "auto_renew": "off",
-    "cf_plan": "Free",
-    "cf_status": "Active",
-    "dns_records": "0",
-    "dnssec": "off",
-    "domain": "example.com",
-    "expiry": "2027-01-01",
-    "nameservers": [
-      "ns1.example.net",
-      "ns2.example.net"
-    ],
-    "registrar": "Example Registrar"
-  },
+  "domains": [
+    {
+      "auto_renew": "off",
+      "cf_account_masked": "us***@example.com",
+      "cf_plan": "Free",
+      "cf_status": "Active",
+      "dns_records": "0",
+      "dnssec": "off",
+      "domain": "example.com",
+      "expiry": "2027-01-01",
+      "id": "example-com",
+      "label": "主域名",
+      "nameservers": [
+        "ns1.example.net",
+        "ns2.example.net"
+      ],
+      "note": "Sample card only.",
+      "registrar": "Example Registrar",
+      "registrar_login": "Example login",
+      "status": "Active",
+      "term": "1 year"
+    },
+    {
+      "auto_renew": "manual (free)",
+      "cf_account_masked": "",
+      "cf_plan": "",
+      "cf_status": "not on Cloudflare",
+      "dns_records": "system-default DNS, no custom records",
+      "dnssec": "off",
+      "domain": "example.org",
+      "expiry": "2027-06-01",
+      "id": "example-org",
+      "label": "免费域名（示例）",
+      "nameservers": [
+        "ns1.example.net",
+        "ns2.example.net"
+      ],
+      "note": "Sample card only; renew manually inside the free window.",
+      "registrar": "Example Free Registrar",
+      "registrar_login": "Example login",
+      "status": "normal",
+      "term": "free, manual renewal"
+    }
+  ],
   "machines": [
     {
       "account_masked": "us***@example.com",

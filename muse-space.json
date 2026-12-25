@@ -17,7 +17,9 @@
     "masked accounts only, no secrets stored",
     "auto-discovering scheduled-task sync",
     "daily patrol and 30-minute refresh automation",
-    "own-server cards with CPU/memory/disk usage and load average (null = awaiting probe, never 0%)"
+    "own-server cards with CPU/memory/disk usage and load average (null = awaiting probe, never 0%)",
+    "multiple domain cards at the same level and in the same style (new domains get their own card, not a note)",
+    "refresh on open / return to foreground only, no 30-second polling"
   ],
   "install": "INSTALL.md",
   "license": "MIT",
@@ -34,5 +36,5 @@
   ],
   "title": "AI Cloud Panel",
   "type": "space",
-  "version": "1.2.0"
+  "version": "1.3.0"
 }
